@@ -1,0 +1,28 @@
+{
+  "port": 4020,
+  "mockPayments": true,
+  "prices": {
+    "ETH": "useApi:coingecko",
+    "BTC": "useApi:coingecko",
+    "SOL": "useApi:coingecko",
+    "USDC": 1,
+    "MATIC": "useApi:coingecko"
+  },
+  "fallbackPrices": {
+    "ETH": 3000,
+    "BTC": 90000,
+    "SOL": 180,
+    "USDC": 1,
+    "MATIC": 1.1
+  },
+  "balances": {
+    "default": {
+      "ETH": "1.5",
+      "USDC": "250.00"
+    },
+    "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045": {
+      "ETH": "3.2",
+      "USDC": "500.00"
+    }
+  }
+}
