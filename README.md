@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Atharvsp02/pinionos-emulator/blob/main/assets/logo.jpg" alt="PinionOS Emulator Logo" width="220" />
+<img src="https://github.com/atharvsp02/pinionos-emulator/blob/main/assets/logo.jpg" alt="PinionOS Emulator Logo" width="220" />
 
 # PinionOS Emulator
 
@@ -25,7 +25,7 @@ Your app code does not change. You only swap the URL.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Atharvsp02/pinionos-emulator.git
+git clone https://github.com/atharvsp02/pinionos-emulator.git
 cd pinionos-emulator
 npm install
 ```

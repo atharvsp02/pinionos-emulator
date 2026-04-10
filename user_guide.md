@@ -9,7 +9,7 @@ Step-by-step guide for testing your product against the emulator. Each section i
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/Atharvsp02/pinionos-emulator.git
+git clone https://github.com/atharvsp02/pinionos-emulator.git
 cd pinionos-emulator
 npm install
 ```
