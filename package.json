@@ -1,7 +1,7 @@
 {
   "name": "@atharvsp02/pinionos-emulator",
   "private": true,
-  "version": "0.3.0",
+  "version": "1.0.0",
   "description": "Local PinionOS emulator for free agent development",
   "main": "dist/src/emulator.js",
   "bin": {
